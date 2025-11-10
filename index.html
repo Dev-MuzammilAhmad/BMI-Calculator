@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main">
+      <h1>BMI Calculator</h1>
+
+      <div class="intro-section">
+        <p>
+          The Body Mass Index (BMI) is a measure that uses your weight and height
+          to calculate if your weight is healthy.
+        </p>
+       <h3>BMI Categories:</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>BMI Range</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Underweight</td>
+      <td>Less than 18.5</td>
+    </tr>
+    <tr>
+      <td>Normal Weight</td>
+      <td>18.5 – 24.9</td>
+    </tr>
+    <tr>
+      <td>Overweight</td>
+      <td>25.0 – 29.9</td>
+    </tr>
+    <tr>
+      <td>Obesity</td>
+      <td>30.0 or greater</td>
+    </tr>
+  </tbody>
+</table>
+
+      </div>
+      <form>
+        <div class="weight-div">
+          <label for="weight">Enter Weight (KGs):</label>
+          <input type="number" placeholder="Enter Weight in KGs" id="weight" />
+        </div>
+        <div>
+          <label>Enter Height:</label>
+          <div class="height-div">
+            <input type="number" placeholder="Feet" id="feets" />
+            <input type="number" placeholder="Inches" id="inches" />
+          </div>
+        </div>
+        <button id="submit">Calculate BMI</button>
+      </form>
+
+      <div class="result" id="result">
+        <h2>Your BMI is : <span id="bmiValue"></span></h2>
+        <h3>Status: <span id="bmiCategory"></span></h3>
+      </div>
+
+      <button id="clearBtn" class="clear-button">Clear All</button>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
